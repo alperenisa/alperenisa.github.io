@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+html {
+  color-scheme: dark light;
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+img[alt="Kedi"] {
+    max-height: 128px;
+}
