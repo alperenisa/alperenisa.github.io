@@ -1,6 +1,6 @@
 * {
-    box-sizing: border-box;
-    font-family: system-ui, sans-serif;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
 }
 
 html {
@@ -18,5 +18,8 @@ body {
 }
 
 img[alt="Kedi"] {
-    max-height: 128px;
+  max-height: 128px;
+  filter: drop-shadow(0rem 0rem 0.1rem rgba(0, 0, 0, 0.7))
+    drop-shadow(0rem 0.2rem 0.1rem rgba(0, 0, 0, 0.3))
+    drop-shadow(0rem 0.2rem 0.4rem rgba(0, 0, 0, 0.5));
 }
