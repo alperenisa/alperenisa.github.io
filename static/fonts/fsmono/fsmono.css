@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fsmono-bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  font-style: italic;
+  font-weight: 700;
+  src: url("fsmono-italic-bold.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fsmono.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fantasque Sans Mono";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fsmono-italic.woff2") format("woff2");
+}
